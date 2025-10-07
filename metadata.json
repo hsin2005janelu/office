@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Office - Virtual Collaboration Space",
+  "description": "A video-centric virtual office for remote teams. Create rooms, hold meetings, record conversations, track presence, and communicate seamlessly through integrated chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
